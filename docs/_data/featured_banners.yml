@@ -62,9 +62,23 @@
   accent: platform
 
 - type: video
+  title: "Your APIs, Your Rules: Securing Access with OpenShift"
+  description: Live session — Connectivity Link API security on OpenShift.
+  url: https://www.youtube.com/live/B6_PAFSzWOA
+  cta: Watch talk
+  accent: video
+
+- type: video
   title: "Quarkus Club: Operators in Java"
   description: Live session — Quarkus + JOSDK on OpenShift.
   url: https://www.youtube.com/live/WwMOUMQyq4s
+  cta: Watch talk
+  accent: video
+
+- type: video
+  title: "Nerdearla: Cloud Development Environments"
+  description: Test Drive Red Hat — CDEs for developers and platform teams.
+  url: https://www.youtube.com/watch?v=o3UMebF2Rg0
   cta: Watch talk
   accent: video
 
@@ -73,4 +87,11 @@
   description: Full demo — install, console plugin, and your first flow.
   url: https://www.youtube.com/watch?v=WrBCYtnbf7Q
   cta: Watch video
+  accent: video
+
+- type: project
+  title: Unlock self-service API credentials
+  description: Interactive demo — API keys and OIDC on Connectivity Link.
+  url: https://www.redhat.com/en/interactive-demo/unlock-self-service-api-credentials-connectivity-link
+  cta: Watch demo
   accent: video

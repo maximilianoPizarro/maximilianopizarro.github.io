@@ -1,10 +1,12 @@
-- id: neuroface-connectivity-link-governance
-  youtube_id: R0sY7CixkgQ
-  title: Govern Computer Vision with Connectivity Link — NeuroFace YOLO-PPE on OpenShift
-  description: Walkthrough of the ia-computer-vision Validated Pattern on a hub-only OpenShift cluster — NeuroFace YOLO-PPE object detection with API governance via Connectivity Link.
-  category: ai
+# Order: highest-value talks first. Home shows featured:true in this file order.
+
+- id: your-apis-your-rules-securing-access-openshift
+  youtube_id: B6_PAFSzWOA
+  title: "Your APIs, Your Rules: Securing Access with OpenShift"
+  description: Live session on securing API access with Red Hat Connectivity Link on OpenShift — self-service credentials, AuthPolicy, and gateway-enforced access control.
+  category: integration
   featured: true
-  tags: [NeuroFace, Connectivity Link, OpenShift AI, YOLO, Computer Vision]
+  tags: [Connectivity Link, OpenShift, API Security, AuthPolicy]
 
 - id: quarkus-club-operators-java
   youtube_id: WwMOUMQyq4s
@@ -13,6 +15,14 @@
   category: integration
   featured: true
   tags: [Quarkus, JOSDK, Operator, OpenShift, Camel]
+
+- id: nerdearla-cde-test-drive
+  youtube_id: o3UMebF2Rg0
+  title: "Nerdearla: Test Drive Red Hat — Cloud Development Environments (CDEs)"
+  description: Nerdearla Argentina talk — remote cloud development environments on Red Hat, productivity and team consistency, AI/DevOps integration, and real use cases for developers and platform engineers.
+  category: platform
+  featured: true
+  tags: [Nerdearla, CDE, OpenShift, Dev Spaces, Developer Experience]
 
 - id: openshift-integration-operator
   youtube_id: WrBCYtnbf7Q
@@ -45,6 +55,14 @@
   category: integration
   featured: true
   tags: [Kaoto, Camel, Dev Spaces, Integration]
+
+- id: neuroface-connectivity-link-governance
+  youtube_id: R0sY7CixkgQ
+  title: Govern Computer Vision with Connectivity Link — NeuroFace YOLO-PPE on OpenShift
+  description: Walkthrough of the ia-computer-vision Validated Pattern on a hub-only OpenShift cluster — NeuroFace YOLO-PPE object detection with API governance via Connectivity Link.
+  category: ai
+  featured: true
+  tags: [NeuroFace, Connectivity Link, OpenShift AI, YOLO, Computer Vision]
 
 - id: ppe-safety-detection
   youtube_id: L7euFW1kQB0
@@ -83,7 +101,7 @@
   title: Deploy LibreChat on Developer Sandbox
   description: Full walkthrough deploying LibreChat v0.8.5-rc1 multi-model AI chat on Red Hat OpenShift Developer Sandbox with LiteLLM proxy, Granite, Qwen, and Nemotron models.
   category: ai
-  featured: true
+  featured: false
   tags: [LibreChat, Developer Sandbox, AI, OpenShift, LiteLLM]
 
 - id: librechat-openshift

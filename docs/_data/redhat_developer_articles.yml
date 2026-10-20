@@ -1,3 +1,14 @@
+- id: unlock-self-service-api-credentials-connectivity-link-demo
+  title: Unlock self-service API credentials on Connectivity Link
+  subtitle: Red Hat — interactive demo
+  description: Interactive demo of the full self-service credential lifecycle on Connectivity Link — API keys and OIDC clients from Developer Hub, AuthPolicy enforcement, Gateway metrics, and credential revocation on OpenShift.
+  url: https://www.redhat.com/en/interactive-demo/unlock-self-service-api-credentials-connectivity-link
+  date: 2026-10-19
+  featured: true
+  badge: Interactive Demo
+  link_label: Watch interactive demo →
+  tags: [Connectivity Link, Developer Hub, AuthPolicy, OIDC, OpenShift]
+
 - id: unlock-self-service-api-credentials-connectivity-link
   title: Unlock self-service API credentials on Connectivity Link
   subtitle: Red Hat Developer — learning path

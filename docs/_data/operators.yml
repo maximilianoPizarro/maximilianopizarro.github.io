@@ -14,8 +14,8 @@
   title: Kairos Operator
   description: AI-powered Kubernetes resource optimizer with Server-Side Apply, ArgoCD-safe multi-cluster governance, HPA/KEDA/VPA coexistence, and approval workflows.
   operatorhub_url: https://operatorhub.io/operator/kairos-operator
-  docs_url: https://maximilianopizarro.github.io/kairos-operator/
-  github_repo: https://github.com/maximilianopizarro/kairos-operator
+  docs_url: https://maximilianopizarro.github.io/kairos/
+  github_repo: https://github.com/maximilianoPizarro/kairos
   version: "2.0.1"
   capability: Full Lifecycle
   openssf_badge: false

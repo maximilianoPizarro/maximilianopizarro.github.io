@@ -1,3 +1,14 @@
+- id: walk-lightwell-network-path-sbom-signed-deploy
+  title: Walk the Lightwell Network path from SBOM to signed deploy
+  subtitle: Red Hat — interactive demo
+  description: Interactive demo of trusted software supply chain automation on OpenShift — Dependency Analytics in Dev Spaces, Tekton PipelineRuns, Trusted Artifact Signer, SBOM and CVE analysis in Trusted Profile Analyzer, Rekor transparency logs, and Advanced Cluster Security.
+  url: https://www.redhat.com/en/interactive-demo/walk-lightwell-network-path-sbom-signed-deploy
+  date: 2026-12-04
+  featured: true
+  badge: Interactive Demo
+  link_label: Watch interactive demo →
+  tags: [Lightwell, Supply Chain, SBOM, Tekton, OpenShift]
+
 - id: unlock-self-service-api-credentials-connectivity-link-demo
   title: Unlock self-service API credentials on Connectivity Link
   subtitle: Red Hat — interactive demo

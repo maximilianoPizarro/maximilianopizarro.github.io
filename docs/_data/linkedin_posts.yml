@@ -1,3 +1,8 @@
+- title: "Demo Deep Dive EP16: Your APIs, Your Rules"
+  description: Live session with Cedric Clyburn — self-service OIDC clients from Developer Hub, Connectivity Link AuthPolicy, and credential revocation on OpenShift without ticket back-and-forth.
+  url: https://www.linkedin.com/posts/maximiliano-gregorio-pizarro-consultor-it_your-apis-your-rules-securing-access-with-activity-7518077429324673024-YoYI
+  tags: [Connectivity Link, Developer Hub, Demo Deep Dive, OpenShift]
+
 - title: Kairos Operator is live on OperatorHub
   description: Kairos Operator v2.1.0 is published on OperatorHub — metrics-driven right-sizing for OpenShift with ArgoCD-safe Server-Side Apply, optional AI autopilot, and a multi-cluster hub console.
   url: https://www.linkedin.com/pulse/kairos-operator-live-operatorhub-intelligent-resource-pizarro-kyyef/

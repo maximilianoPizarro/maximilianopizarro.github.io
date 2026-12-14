@@ -1,3 +1,13 @@
+- id: oil-and-gas-edge
+  title: Oil and Gas Edge — Ignition SCADA
+  subtitle: Validated Pattern on OpenShift
+  description: Control-room Ignition 8.3 Gateway on the OpenShift hub connected over Gateway Network to field sites — each site is a RHEL VM on OpenShift Virtualization running Device Edge (MicroShift) and Ignition Edge, with Connectivity Link, Keycloak, Kafka, and GitOps.
+  url: https://maximilianopizarro.github.io/oil-and-gas-edge/
+  category: platform
+  featured: true
+  tags: [Ignition, MicroShift, Connectivity Link, Edge, OpenShift]
+  link_label: Read docs
+
 - id: rhdh-agent-sandbox
   title: Agent-friendly Developer Hub
   subtitle: RHDH 1.10 + Lightspeed on Developer Sandbox
@@ -87,6 +97,46 @@
   featured: false
   tags: [Quarkus, JOSDK, Operator, OLM, OpenShift]
   link_label: View slides
+
+- id: lightwell-demo-showroom
+  title: Lightwell Demo Showroom
+  subtitle: Antora / RHDP workshop format
+  description: Public Lightwell demo showroom in Antora / RHDP format — companion materials for trusted software supply chain labs on OpenShift.
+  url: https://maximilianopizarro.github.io/lightwell-demo-showroom/modules/index.html
+  category: security
+  featured: false
+  tags: [Lightwell, Supply Chain, OpenShift, Showroom]
+  link_label: Open showroom
+
+- id: rhbk-cert
+  title: RHBK Certificate Rotation
+  subtitle: Automated cert lifecycle pattern
+  description: Validated Pattern for automated certificate rotation with Red Hat Build of Keycloak — External Secrets, Vault, and GitOps-driven renewals used by patterns such as Oil and Gas Edge.
+  url: https://maximilianopizarro.github.io/rhbk-cert/
+  category: security
+  featured: false
+  tags: [RHBK, Certificates, Vault, GitOps, OpenShift]
+  link_label: Read docs
+
+- id: openshift-kafka-day-roadshow
+  title: OpenShift Kafka Day Roadshow
+  subtitle: Streams workshop showroom
+  description: Hands-on OpenShift Kafka Day roadshow — Apache Kafka on OpenShift Streams, event-driven patterns, and operator workflows in showroom format.
+  url: https://maximilianopizarro.github.io/openshift-kafka-day-roadshow/kafka-day-roadshow/main/index.html
+  category: integration
+  featured: false
+  tags: [Kafka, Streams, OpenShift, Roadshow]
+  link_label: Start workshop
+
+- id: camel-day-roadshow
+  title: Red Hat Apache Camel Day Roadshow
+  subtitle: Camel on Developer Sandbox
+  description: Red Hat Apache Camel Day roadshow — Camel integrations, Kaoto, and cloud-native messaging patterns on OpenShift Developer Sandbox.
+  url: https://maximilianopizarro.github.io/camel-k-devsandbox/camel-day-roadshow/main/index.html
+  category: integration
+  featured: false
+  tags: [Camel, Kaoto, OpenShift, Roadshow]
+  link_label: Start workshop
 
 - id: event-driven-architecture
   title: Event-Driven Architecture Live

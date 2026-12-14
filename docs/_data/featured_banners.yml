@@ -6,6 +6,20 @@
   accent: sponsor
 
 - type: project
+  title: Walk the Lightwell Network path
+  description: Interactive demo — SBOM to signed deploy on OpenShift.
+  url: https://www.redhat.com/en/interactive-demo/walk-lightwell-network-path-sbom-signed-deploy
+  cta: Watch demo
+  accent: video
+
+- type: project
+  title: Oil and Gas Edge — Ignition
+  description: Validated Pattern — Ignition SCADA, MicroShift, and Connectivity Link.
+  url: https://maximilianopizarro.github.io/oil-and-gas-edge/
+  cta: Read docs
+  accent: platform
+
+- type: project
   title: Agent-friendly Developer Hub
   description: RHDH 1.10 + Lightspeed + MCP on Developer Sandbox.
   url: https://maximilianopizarro.github.io/rhdh-agent-sandbox/
